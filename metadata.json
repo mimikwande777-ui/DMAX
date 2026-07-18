@@ -1,0 +1,6 @@
+{
+  "name": "DMAX Construction",
+  "description": "Website for DMAX Construction, a premier general contractor in San Dimas, CA specializing in ADUs, home remodels, and luxury renovations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
